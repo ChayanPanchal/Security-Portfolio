@@ -1,187 +1,60 @@
-# soc-analyst-portfolio
-Fictional SOC incident reports and security analysis examples created to demonstrate cybersecurity skills.
+# SOC Analyst Portfolio
 
-SOC Analyst Portfolio
+Incident tickets, Splunk queries and analysis notes showing how I approach alert triage and investigation as a SOC / Blue Team analyst.
 
-Fictional security operations tickets, Splunk queries, and analysis examples.
-============
+> **Note:** All scenarios are fictional. This repository contains no real organisational, customer or confidential data.
 
- Overview
+## Start here
 
-This repository contains fictional SOC (Security Operations Centre) incident reports, sample Splunk detection queries, and security analysis examples created to demonstrate my understanding of:
+| Scenario | What it covers | MITRE ATT&CK |
+|---|---|---|
+| [Impossible travel sign-in](tickets/impossible-travel-ticket.md) | Suspected credential compromise | [T1078](https://attack.mitre.org/techniques/T1078/) Valid Accounts |
+| [Password spray](tickets/password-spray-ticket.md) | Spray attempt against an external VPN portal | [T1110.003](https://attack.mitre.org/techniques/T1110/003/) Password Spraying |
+| [Phishing email](tickets/phishing-ticket.md) | Credential harvesting link | [T1566.002](https://attack.mitre.org/techniques/T1566/002/) Spearphishing Link |
+| [Malware dropper](tickets/malware-ticket.md) | Obfuscated PowerShell command | [T1059.001](https://attack.mitre.org/techniques/T1059/001/) PowerShell |
+| [SMB enumeration](tickets/smb-lateral-movement-ticket.md) | Suspected lateral movement | [T1135](https://attack.mitre.org/techniques/T1135/) Network Share Discovery |
 
-Security alert triage
+## Splunk queries
 
-SIEM analysis (Splunk, Sentinel concepts)
+| File | Focus |
+|---|---|
+| [Authentication](splunk-queries/authentication-queries.md) | Impossible travel, password spraying |
+| [Malware and EDR](splunk-queries/malware-and-edr-queries.md) | Suspicious PowerShell and malware execution |
+| [Lateral movement](splunk-queries/lateral-movement-queries.md) | SMB enumeration and lateral movement |
 
-Incident documentation and reporting
+## Skills demonstrated
 
-Threat detection logic
+- **Alert triage:** interpreting SIEM and EDR alerts and deciding what needs action
+- **Investigation:** analysing authentication anomalies, suspicious processes and phishing
+- **Detection logic:** writing searches with aggregation and correlation across log sources
+- **Response:** recommending containment and remediation steps
+- **Documentation:** recording evidence and decisions clearly
 
-Malware/suspicious behaviour investigation
+The tickets are modelled on workflows involving Splunk, Microsoft Sentinel, Microsoft Defender and CrowdStrike Falcon, and on standard incident response processes.
 
-MITRE ATT&CK mapping
+## Repository structure
 
-Lateral movement & authentication anomaly detection
-
-All examples are entirely fictional with no real organisational data.
-The goal of this repository is to show how I would approach SOC Analyst or Blue Team tasks in a professional environment.
-
-Repository Structure
+```text
 soc-analyst-portfolio/
-│
-├── tickets/
-│   ├── impossible-travel-ticket.md
-│   ├── malware-ticket.md
-│   ├── password-spray-ticket.md
-│   ├── phishing-ticket.md
-│   └── smb-lateral-movement-ticket.md
-│
-├── splunk-queries/
-│   ├── authentication-queries.md
-│   ├── malware-and-edr-queries.md
-│   └── lateral-movement-queries.md
-│
+├── tickets/          # Incident reports
+├── splunk-queries/   # Detection and hunting queries
 └── README.md
-================================================
+```
 
- What This Portfolio Demonstrates
- 
- 1. SOC Incident Triage Skills
+## Roadmap
 
-Each ticket shows how I would:
+- [ ] New scenarios: early-stage ransomware, AWS/Azure alerts, privilege escalation, DNS tunnelling
+- [ ] More Splunk and Sentinel queries
+- [ ] Sigma rules and threat hunting playbooks
+- [ ] Full MITRE ATT&CK mapping inside each ticket
+- [ ] Sample log datasets
+- [ ] Investigation workflow diagrams
 
-Interpret SIEM/EDR alerts
+## Contact
 
-Investigate authentication anomalies
+**Chayan Panchal**
 
-Identify suspicious processes and behaviour
+- LinkedIn: [linkedin.com/in/chayan-panchal-977108243](https://www.linkedin.com/in/chayan-panchal-977108243/)
+- GitHub: [github.com/ChayanPanchal](https://github.com/ChayanPanchal)
 
-Recognise phishing, credential harvesting, and malware activity
-
-Recommend containment and remediation steps
-
-Document evidence and decisions clearly
-
-The tickets mimic real SOC workflows from:
-
-Splunk
-
-Microsoft Sentinel
-
-CrowdStrike Falcon
-
-Microsoft Defender
-
-Standard IR processes
-=======================
-
- 2. SIEM Analysis & Splunk Querying
-
-The splunk-queries/ folder contains examples of detection and hunting queries for:
-
-Impossible travel
-
-Password sprays
-
-PowerShell malware execution
-
-SMB enumeration
-
-Phishing detection
-
-Lateral movement behaviour
-
-These demonstrate understanding of:
-
-Search logic
-
-Aggregations
-
-Correlation rules
-
-Log source awareness
-======================
-
- 3. MITRE ATT&CK Awareness
-
-Many tickets reference behaviours such as:
-
-T1078 – Valid Accounts
-
-T1059 – Command & Scripting Interpreter
-
-T1135 – Network Share Discovery
-
-T1110 – Brute Force
-
-T1566 – Phishing
-
-This shows knowledge of attacker techniques and how SOC teams use ATT&CK to classify incidents.
-========================
-Sample Ticket Scenarios Included
-
-The repository currently includes the following fictional incidents:
-
- Impossible Travel Sign-In (Credential Compromise Suspected)
-
- Malware Dropper via Obfuscated PowerShell Command
-
- Password Spray Attempt via External VPN Portal
-
-Phishing Email with Credential Harvesting Link
-
-Suspicious SMB Enumeration Suggesting Lateral Movement
-
-More scenarios may be added, including:
-
-Ransomware early-stage activity
-
-Cloud security alerts (AWS/Azure)
-
-Endpoint privilege escalation
-
-DNS tunnelling detection
-
-🧭 Purpose of This Repository
-
-This repository exists to:
-
-Demonstrate SOC Analyst capability
-
-Showcase my written communication and analytical process
-
-Provide examples of how I would document and investigate security alerts
-
-Build a public record of my security learning journey
-
-Serve as a portfolio piece for cybersecurity job applications
-
-It does not represent real incidents, real customers, or confidential information.
-
- Future Additions
-
-I plan to expand this portfolio with:
-
-Additional Splunk & Sentinel queries
-
-Sigma rules
-
-Threat hunting playbooks
-
-MITRE ATT&CK mappings per ticket
-
-Small datasets of example logs
-
-Blue Team remediation notes
-Visual diagrams of investigation workflows
-
-Contact
-
-If you're viewing this as part of a job application or recruitment process, you're welcome to reach out via GitHub or LinkedIn.
-
-Visual diagrams of investigation workflows
-
-📫 Contact
-
-If you're viewing this as part of a job application or recruitment process, you're welcome to reach out via GitHub or LinkedIn.
+Recruiters and hiring teams are welcome to get in touch.

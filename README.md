@@ -8,19 +8,19 @@ Incident tickets, Splunk queries and analysis notes showing how I approach alert
 
 | Scenario | What it covers | MITRE ATT&CK |
 |---|---|---|
-| [Impossible travel sign-in](tickets/impossible-travel-ticket.md) | Suspected credential compromise | [T1078](https://attack.mitre.org/techniques/T1078/) Valid Accounts |
-| [Password spray](tickets/password-spray-ticket.md) | Spray attempt against an external VPN portal | [T1110.003](https://attack.mitre.org/techniques/T1110/003/) Password Spraying |
-| [Phishing email](tickets/phishing-ticket.md) | Credential harvesting link | [T1566.002](https://attack.mitre.org/techniques/T1566/002/) Spearphishing Link |
-| [Malware dropper](tickets/malware-ticket.md) | Obfuscated PowerShell command | [T1059.001](https://attack.mitre.org/techniques/T1059/001/) PowerShell |
-| [SMB enumeration](tickets/smb-lateral-movement-ticket.md) | Suspected lateral movement | [T1135](https://attack.mitre.org/techniques/T1135/) Network Share Discovery |
+| Impossible travel sign-in | Suspected credential compromise | T1078 Valid Accounts |
+| Password spray | Spray attempt against an external VPN portal | T1110.003 Password Spraying |
+| Phishing email | Credential harvesting link | T1566.002 Spearphishing Link |
+| Malware dropper | Obfuscated PowerShell command | T1059.001 PowerShell |
+| SMB enumeration | Suspected lateral movement | T1135 Network Share Discovery |
 
 ## Splunk queries
 
 | File | Focus |
 |---|---|
-| [Authentication](splunk-queries/authentication-queries.md) | Impossible travel, password spraying |
-| [Malware and EDR](splunk-queries/malware-and-edr-queries.md) | Suspicious PowerShell and malware execution |
-| [Lateral movement](splunk-queries/lateral-movement-queries.md) | SMB enumeration and lateral movement |
+| Authentication | Impossible travel, password spraying |
+| Malware and EDR | Suspicious PowerShell and malware execution |
+| Lateral movement | SMB enumeration and lateral movement |
 
 ## Skills demonstrated
 
